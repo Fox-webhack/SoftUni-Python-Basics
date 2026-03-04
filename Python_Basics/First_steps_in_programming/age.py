@@ -1,0 +1,5 @@
+name = (str)(input())
+secound_name = (str)(input())
+age = (int)(input())
+town = (str)(input())
+print(f"You are {name} {secound_name}, a {age}-years old person from {town}.")

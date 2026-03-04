@@ -1,0 +1,5 @@
+deposit_sum = float(input())
+time = int(input())
+percent = float(input())
+sum = deposit_sum + time *((deposit_sum*percent/100)/12)
+print(sum)
